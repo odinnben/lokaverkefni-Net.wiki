@@ -1,2 +1,12 @@
 # 20.04.2018
 ## Fyrsti Tíminn fór út í það að skilulegja hvað við egium að gera og finndum ip tölu fyrir verkefnið
+
+# 24.04.2018
+## mætti ekki var að taka verkelga billprófið
+
+# 27.04.2018
+## fór að skoða á námsefnið hvernig ætti að setja upp router og switch svo fór ég að fikta aðeins í cisco packet tracer
+
+# 4.05.2018
+## 
+
